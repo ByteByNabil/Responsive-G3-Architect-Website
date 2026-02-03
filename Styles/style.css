@@ -1,0 +1,780 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+.work-sans-font {
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* Shared styles */
+.display-flex {
+    display: flex;
+}
+
+/* Dark 01 */
+.text-black {
+    color: #131313;
+}
+
+/* Dark 02 */
+.text-gray {
+    color: #424242;
+}
+
+/* Dark 03 */
+.text-light-gray {
+    color: #727272;
+}
+
+.bg-light {
+    background: rgba(255, 144, 14, 0.10);
+    height: 920px;
+    margin-bottom: 60px;
+}
+
+/* .btn-primary {
+    border-radius: 6px;
+    background: #FF900E;
+    color: #FFF;
+    text-align: center;
+    font-family: "Work Sans";
+    font-size: 0.875rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    padding: 1.25rem 1.5rem;
+    border: none;
+    margin-bottom: 35px;
+} */
+
+.section-title {
+    font-size: 31px;
+    font-weight: 700;
+    margin-bottom: 0;
+}
+
+/* Header Styles */
+
+
+
+/* Navbar related styles */
+
+.navbar {
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.brand {
+    text-align: center;
+    font-family: "Work Sans";
+    font-size: 2rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.navbar,
+.banner,
+.img-container,
+main,
+footer {
+    max-width: 994px;
+    margin: 0 auto;
+
+}
+
+.nav-item {
+    list-style: none;
+    margin-right: 30px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--Dark-02, #424242);
+    text-align: center;
+    font-family: "Work Sans";
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 345;
+    line-height: 18px;
+
+}
+
+
+/* Banner Related Style */
+
+.banner-content {
+    max-width: 595px;
+    margin: 0 auto;
+}
+
+.btn {
+    text-align: center;
+}
+
+.banner-title {
+    font-family: Work Sans;
+    font-size: 2.75rem;
+    font-weight: 700;
+    line-height: 3.25rem;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.banner-description {
+
+    text-align: center;
+    font-family: "Work Sans";
+    font-size: 0.68rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.125rem;
+    margin-bottom: 22px;
+
+}
+
+.img-style {
+    width: 100%;
+}
+
+main>section {
+    margin-bottom: 90px;
+}
+
+/* teams and features related styles */
+.teams {
+    align-items: center;
+    gap: 50px;
+}
+
+.team-img-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+
+}
+
+.team-img-container img {
+    width: 236px;
+}
+
+.our-features {
+    max-width: 371px;
+}
+
+.feature-title #quick-list {
+    font-family: "Work Sans";
+    font-size: 31px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.feature-title #of-our {
+    font-family: "Work Sans";
+    font-size: 31px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+/* Features section related styles */
+.features {
+    gap: 100px;
+}
+
+.feature-img img {
+    width: 490px;
+    height: 678px;
+}
+
+#feature-section-title {
+    border-left: 5px solid #FF900E;
+    padding-left: 20px;
+    width: 323px;
+    margin-bottom: 20px;
+}
+
+#feature-section-description {
+    width: 405px;
+    margin-bottom: 20px;
+}
+
+.feature-card {
+    max-width: 405px;
+    border-radius: 6px;
+    background: #FFF;
+    box-shadow: 0px 4px 30px 0px rgba(0, 0, 0, 0.06);
+    padding: 20px;
+    margin-bottom: 12px;
+}
+
+.feature-card .feature-title {
+    color: var(--Dark-01, #131313);
+    font-family: "Work Sans";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    margin: 0;
+}
+
+#feature-card-description {
+    margin-bottom: 0;
+}
+
+.btn-primary {
+    border-radius: 6px;
+    background: #FF900E;
+    color: #FFF;
+    text-align: center;
+    font-family: "Work Sans";
+    font-size: 0.875rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    padding: 1.25rem 1.5rem;
+    border: none;
+    margin-bottom: 35px;
+}
+
+#experience-badge {
+    padding: 31px 29px;
+    font-family: "Work Sans";
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 28px;
+    margin-left: -70px;
+    margin-top: -90px;
+}
+
+#experience-year {
+    text-align: center;
+    font-family: "Work Sans";
+    font-size: 45px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 48px;
+    /* 107.692% */
+}
+
+/* Some facts related style */
+
+#section-description {
+    width: 374px;
+    margin-bottom: 48px;
+}
+
+.fact {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    width: 100%;
+    margin: 0 35px;
+
+}
+
+.fact-card {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    max-width: 167px;
+    max-height: 167px;
+    border-radius: 6px;
+    border: 1px solid #FF900E;
+    padding-top: 31px;
+    padding-bottom: 31px;
+}
+
+.fact-number {
+    color: var(--Dark-02, #424242);
+    font-family: "Work Sans";
+    font-size: 31px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    margin: 0 auto;
+}
+
+.fact-name {
+    color: var(--Dark-03, #727272);
+    font-family: "Work Sans";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    margin: 0 auto;
+}
+
+.feature-title #features {
+    color: #FF900E;
+    font-family: "Work Sans";
+    font-size: 31px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.feature-description {
+    font-family: "Work Sans";
+    font-size: 11px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 18px;
+    margin-bottom: 22px;
+}
+
+/* Sponsor Related Style */
+
+.sponsor {
+    text-align: center;
+}
+
+#sponsor-description {
+    width: 374px;
+    margin: 0 auto;
+    margin-top: 20px;
+    margin-bottom: 35px;
+}
+
+.sponsor-banner {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    justify-content: center;
+    align-items: center;
+
+}
+
+.sponsor-banner img {
+    width: 106px;
+    margin: 0 auto;
+    filter: grayscale(100%);
+}
+
+/* Footer section */
+.footer-section {
+    border-radius: 6px;
+    background: #FFF4E7;
+    color: var(--Dark-02, #424242);
+    text-align: center;
+    font-family: "Work Sans";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    padding: 27px 150px;
+
+}
+
+
+
+
+@media screen and (max-width:576px) {
+
+    .navbar,
+    .nav-links,
+    .teams,
+    .features {
+        flex-direction: column;
+        gap: 20px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .bg-light {
+        height: auto;
+        width: 100%;
+    }
+
+    .navbar,
+    .banner,
+    .img-container {
+        width: 100%;
+        margin: 0 auto;
+
+    }
+
+    .brand {
+        text-align: center;
+        font-family: "Work Sans";
+        font-size: 1rem;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        margin-bottom: 0;
+        /* padding-bottom: 0; */
+    }
+
+    .nav-link {
+        text-decoration: none;
+        color: var(--Dark-02, #424242);
+        text-align: center;
+        font-family: "Work Sans";
+        font-size: 9px;
+        font-style: normal;
+        font-weight: 345;
+        line-height: 10px;
+
+    }
+
+    .banner-title {
+        font-family: Work Sans;
+        font-size: 1.50rem;
+        font-weight: 700;
+        line-height: 2rem;
+        letter-spacing: 0%;
+        text-align: center;
+    }
+
+    .banner-description {
+
+        text-align: center;
+        margin-bottom: 22px;
+        padding: 0 2rem;
+
+    }
+
+    .btn-primary {
+        border-radius: 6px;
+        font-size: 0.50rem;
+        font-style: normal;
+        font-weight: 600;
+        line-height: normal;
+        padding: .75rem 1rem;
+        border: none;
+        margin-bottom: 35px;
+    }
+
+    .team-img-container {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .our-features {
+        margin: 0 20px;
+    }
+
+    .feature-title #quick-list {
+        font-family: "Work Sans";
+        font-size: 22px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+    }
+
+    .feature-title #of-our {
+        font-family: "Work Sans";
+        font-size: 22px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+    }
+
+    .feature-title #features {
+        font-family: "Work Sans";
+        font-size: 22px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+    }
+
+    .feature-img img {
+        width: 100%;
+        height: auto;
+
+    }
+
+    .btn-third {
+        text-align: center;
+    }
+
+    #experience-badge {
+        margin-top: 20px;
+        margin-left: 0px;
+
+    }
+
+    #section-description {
+        width: 100%;
+    }
+
+    #feature-section-title {
+        font-size: 25px;
+
+    }
+
+    .feature-section,
+    #feature-section-title,
+    #feature-section-description {
+        width: 100%;
+    }
+
+    .fact {
+
+        grid-template-columns: repeat(1, 1fr);
+        gap: 12px;
+        margin: 0;
+    }
+
+    .fact-card {
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    #sponsor-description {
+        width: 100%;
+    }
+
+    .sponsor-banner {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+        justify-content: center;
+        align-items: center;
+
+
+    }
+
+    .sponsor-banner img {
+        width: 70px;
+        margin: 0 auto;
+
+    }
+
+    footer {
+        width: 100%;
+        margin: 0 auto;
+
+    }
+
+    .footer-section {
+        padding: 20px 20px;
+    }
+
+
+}
+
+@media screen and (min-width:576px) and (max-width:768px) {
+
+    .bg-light {
+        height: auto;
+        width: 100%;
+    }
+
+    .navbar,
+    .banner,
+    .img-container {
+        width: 100%;
+        margin: 0 auto;
+
+    }
+
+    .brand {
+        text-align: center;
+        font-family: "Work Sans";
+        font-size: 1.2rem;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        margin-left: 20px;
+    }
+
+    .nav-link {
+        text-decoration: none;
+        color: var(--Dark-02, #424242);
+        text-align: center;
+        font-family: "Work Sans";
+        font-size: 10px;
+        font-style: normal;
+        font-weight: 345;
+        line-height: 12px;
+
+    }
+
+    .banner-title {
+        font-family: Work Sans;
+        font-size: 2rem;
+        font-weight: 700;
+        line-height: 2.5rem;
+        letter-spacing: 0%;
+        text-align: center;
+    }
+
+    .btn-primary {
+        border-radius: 6px;
+        font-size: 0.70rem;
+        font-style: normal;
+        font-weight: 600;
+        line-height: normal;
+        padding: 1rem 1.25rem;
+        border: none;
+        margin-bottom: 35px;
+    }
+
+    .teams,
+    .features {
+        flex-direction: column;
+        gap: 20px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .team-img-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .our-features {
+        margin: 0 20px;
+    }
+
+    .feature-title #quick-list {
+        font-family: "Work Sans";
+        font-size: 26px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+    }
+
+    .feature-title #of-our {
+        font-family: "Work Sans";
+        font-size: 26px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+    }
+
+    .feature-title #features {
+        font-family: "Work Sans";
+        font-size: 26px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+    }
+
+    .feature-img img {
+        width: 100%;
+        height: auto;
+        text-align: center;
+    }
+
+    #experience-badge {
+        margin-top: 20px;
+        margin-left: 0px;
+
+    }
+
+    #section-description {
+        width: 100%;
+    }
+
+    .btn-third {
+        text-align: center;
+    }
+
+    .feature-section,
+    #feature-section-title,
+    #feature-section-description {
+        width: 100%;
+    }
+
+    .some-facts-content {
+        margin-left: 20px;
+    }
+
+    .fact {
+
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+        margin: 0;
+    }
+
+    .fact-card {
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .sponsor-banner {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+    .sponsor-banner img {
+        width: 90px;
+        margin: 0 auto;
+
+    }
+
+    footer {
+        width: 100%;
+        margin: 0 auto;
+
+    }
+
+
+}
+
+@media screen and (min-width:768px) and (max-width:992px) {
+    .bg-light {
+        height: auto;
+        width: 100%;
+    }
+
+    .navbar,
+    .banner,
+    .img-container {
+        width: 100%;
+        margin: 0 auto;
+
+    }
+
+    .feature-img img {
+        width: 100%;
+        height: auto;
+        /* text-align: center; */
+    }
+
+    /* #experience-badge {
+        margin-top: 20px;
+        margin-left: 0px;
+
+    } */
+
+    #section-description {
+        width: 100%;
+    }
+
+    .feature-section,
+    #feature-section-title,
+    #feature-section-description {
+        width: 100%;
+    }
+
+    .some-facts-content {
+        margin-left: 20px;
+    }
+
+    .fact {
+
+        grid-template-columns: repeat(4, 1fr);
+        gap: 12px;
+        margin: 0;
+
+    }
+
+    .fact-card {
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    footer {
+        width: 100%;
+        margin: 0 auto;
+
+    }
+}
